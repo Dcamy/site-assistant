@@ -1,0 +1,8 @@
+.env
+/node_modules
+
+# add to .gitignore if missing
+demo/.env
+node_modules
+demo/node_modules
+demo/dist

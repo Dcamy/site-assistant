@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "skipLibCheck": true,
+    "jsx": "react-jsx",
+    "moduleResolution": "bundler",
+    "baseUrl": ".",
+    "typeRoots": [
+      "./node_modules/@types",
+      "./demo/node_modules/@types"
+    ],
+    "paths": {
+      "react": ["types/react-shim.d.ts"],
+      "react/jsx-runtime": ["types/react-shim.d.ts"],
+      "react-dom": ["demo/node_modules/@types/react-dom/index.d.ts"],
+      "@google/generative-ai": ["demo/node_modules/@google/generative-ai"]
+    },
+    "types": []
+  },
+  "include": ["**/*.ts", "**/*.tsx", "types/**/*.d.ts"]
+}
+
